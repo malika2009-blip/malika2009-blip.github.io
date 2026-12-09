@@ -1,13 +1,13 @@
 # Malika's portfolio
 
-A small portfolio site for Malika's studies, interests, and early projects. It uses a dark Magical Academy theme with gold accents.
+A personal portfolio for Malika's studies, interests, and early projects, styled as a dark Magical Academy with obsidian surfaces and restrained gold details.
 
 ## Pages
 
 - `index.html` — introduction, portrait, languages, and hobbies
-- `about.html` — exam results, school certificates, and gymnastics recognition
-- `projects.html` — three projects with spaces for descriptions and optional links
-- `arcade.html` — an interactive spellbook quiz
+- `about.html` — exam results, school recognition, and extracurricular certificates
+- `projects.html` — Logic Gates, Hour of Code, and Robotics with project descriptions
+- `arcade.html` — a side-scrolling climb through four stacked academy floors: Profile, Academic Milestones, Projects, and Extracurricular
 
 ## Project structure
 
@@ -22,24 +22,28 @@ A small portfolio site for Malika's studies, interests, and early projects. It u
 ├── js/
 │   └── arcade.js
 ├── images/
-│   └── .gitkeep
+│   ├── profile (1).jpg
+│   ├── logic-gates.jpg
+│   ├── hour-of-code.jpg
+│   └── robotics.jpg
 └── README.md
 ```
 
 ## Technologies
 
-The pages are written in HTML and styled with the shared stylesheet at `css/style.css`. The Arcade quiz uses plain JavaScript in `js/arcade.js`. There are no packages or build step.
+The site uses HTML, CSS, and vanilla JavaScript. All pages share `css/style.css`; the Arcade scene is drawn and animated with the Canvas API in `js/arcade.js`. No packages or build step are needed.
 
-## Add your own details
+## Arcade controls
 
-- Replace text in the HTML pages with your own details.
-- Add your portrait as `images/profile.jpg`.
-- Add certificate images as `academic-certificate-1.jpg`, `academic-certificate-2.jpg`, `gymnastics-certificate.jpg`, and `appreciation-letter.jpg`.
-- Add project previews as `project-1.jpg`, `hour-of-code.jpg`, and `robotics.jpg`.
-- Fill in the project description and optional YouTube or project link spaces in `projects.html`.
+- Walk with the left/right arrow keys or A/D.
+- Jump with Space, W, or the up arrow.
+- Scroll over the game scene to move through the floors and stairs.
+- Use the on-screen arrows and Jump button on touch devices.
+- Approach glowing floor sigils to open portfolio notes, and jump to collect the four floating star-seals.
+- Restart returns to the first hall and resets collected seals.
 
-The image slots show a short prompt until the matching file is added. You can change image filenames by editing the corresponding `src` values in the HTML.
+## Images
 
-Each page footer links to the [project repository](https://github.com/2009-blip/2009-blip.github.io).
+The Home portrait currently uses `images/profile (1).jpg`. Project previews use `logic-gates.jpg`, `hour-of-code.jpg`, and `robotics.jpg`. The About page's school and extracurricular cards are text-based and do not need image files.
 
-Open `index.html` in a browser to preview the site. Since it is a static site, it can also be hosted with GitHub Pages.
+Open `index.html` in a browser to preview the site. It is static and can also be hosted with GitHub Pages. Each page footer links to the [project repository](https://github.com/malika2009-blip/malika2009-blip.github.io).

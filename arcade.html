@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Try a short spellbook challenge in Malika Abbasova's Magical Academy arcade.">
+    <meta name="description" content="Explore Malika Abbasova's portfolio through a side-scrolling journey in the Magical Academy.">
     <title>Arcade | Malika Abbasova</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/arcade.js" defer></script>
@@ -25,27 +25,56 @@
       <span class="page-sparkle page-sparkle-one" aria-hidden="true">✦</span>
       <span class="page-sparkle page-sparkle-two" aria-hidden="true">✧</span>
       <span class="page-sparkle page-sparkle-three" aria-hidden="true">✦</span>
+
       <header class="page-heading">
         <p class="eyebrow"><span class="eyebrow-dot"></span> The academy arcade</p>
-        <h1>A little spellbook<br><span>challenge.</span></h1>
-        <p>Five quick questions, one spellbook. Choose the charm that fits each task and see how many you get right.</p>
+        <h1>Climb the floors<br><span>find your story.</span></h1>
+        <p class="page-lede">Start on the Ground Floor for my profile, then climb to academic milestones, projects, and life beyond the classroom.</p>
       </header>
 
-      <section class="spell-game" aria-labelledby="game-title" data-spell-game>
-        <div class="game-topline">
-          <p class="section-kicker">Trial 01 <span aria-hidden="true">✦</span> Spellcraft</p>
-          <p class="game-score" id="game-score">Score <span>0</span></p>
-        </div>
-        <div class="game-content" id="game-content" aria-live="polite">
-          <div class="game-welcome">
-            <span class="game-sparkle" aria-hidden="true">✦</span>
-            <h2 id="game-title">Start your spellbook trial.</h2>
-            <p>Read the task, pick a spell, and make your way through the five-question trial.</p>
-            <button class="button button-primary" type="button" data-action="start">Begin the trial <span aria-hidden="true">→</span></button>
+      <section class="academy-game" data-academy-game aria-label="Interactive Magical Academy portfolio">
+        <div class="academy-hud">
+          <div class="academy-hall-readout">
+            <div class="academy-hall-copy">
+              <span class="academy-hud-label">Current floor</span>
+              <p><strong id="academy-hall-count">Floor 1 / 4</strong><span id="academy-hall-name">Profile · The Grand Entrance</span></p>
+            </div>
+            <div class="academy-progress-track" role="progressbar" aria-label="Journey up the academy floors" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <span class="academy-progress-fill"></span>
+            </div>
           </div>
+          <button class="academy-restart" type="button" data-restart>Restart <span aria-hidden="true">↺</span></button>
         </div>
-        <p class="game-progress" id="game-progress">5 questions <span aria-hidden="true">/</span> untimed</p>
-        <p class="visually-hidden" id="game-announcer" aria-live="polite" aria-atomic="true"></p>
+
+        <div class="academy-world" data-academy-world>
+          <canvas class="academy-canvas" data-academy-canvas tabindex="0" role="img" aria-label="Side-scrolling academy tower with four stacked floors. Move with arrow keys or A and D; jump with Space, W, or Up. Approach glowing sigils for portfolio notes and jump to collect four star-seals.">
+            Your browser does not support the canvas needed for the academy game. The portfolio pages remain available from the navigation.
+          </canvas>
+          <p class="academy-world-hint" aria-hidden="true">Find the four star-seals ✦</p>
+          <p class="academy-seal-meter" aria-label="Academy star-seals collected">
+            <span aria-hidden="true">✦</span>
+            <strong data-seal-count>0</strong>
+            <span>/ 4</span>
+          </p>
+
+          <aside class="academy-scroll" data-academy-scroll hidden aria-labelledby="academy-scroll-title" aria-live="polite">
+            <button class="academy-scroll-close" type="button" data-close-scroll aria-label="Close portfolio parchment">×</button>
+            <p class="academy-scroll-kicker" data-scroll-kicker></p>
+            <h2 id="academy-scroll-title" data-scroll-title></h2>
+            <div class="academy-scroll-content" data-scroll-content></div>
+          </aside>
+        </div>
+
+        <div class="academy-controls" aria-label="On-screen game controls">
+          <div class="academy-direction-controls">
+            <button type="button" data-control="left" aria-label="Move left">←</button>
+            <button type="button" data-control="right" aria-label="Move right">→</button>
+          </div>
+          <button class="academy-jump-control" type="button" data-control="jump">Jump <span aria-hidden="true">✦</span></button>
+        </div>
+
+        <p class="academy-instructions">Move with ← → or A / D to climb the stairs · Jump with Space, W, or ↑ · Scroll over the academy to travel · Find each gold sigil for a parchment · Gather the four star-seals.</p>
+        <p class="visually-hidden" data-academy-announcer aria-live="polite" aria-atomic="true"></p>
       </section>
     </main>
 
