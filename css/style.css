@@ -64,12 +64,17 @@ body::after {
   background:
     radial-gradient(circle 18px at 82% 24%, rgba(255, 231, 183, 0.38) 0 8%, rgba(246, 198, 111, 0.2) 30%, transparent 76%),
     radial-gradient(circle 16px at 18% 72%, rgba(255, 231, 183, 0.34) 0 8%, rgba(246, 198, 111, 0.18) 30%, transparent 76%),
-    linear-gradient(180deg, transparent 0 2px, rgba(255, 242, 215, 0.86) 3px 4px, transparent 5px 11px, rgba(255, 231, 191, 0.62) 12px 13px, transparent 14px 28px) top center / 100% 28px no-repeat,
-    linear-gradient(0deg, transparent 0 2px, rgba(255, 242, 215, 0.78) 3px 4px, transparent 5px 12px, rgba(255, 231, 191, 0.56) 13px 14px, transparent 15px 30px) bottom center / 100% 30px no-repeat,
-    linear-gradient(180deg, #f3d9b2 0 2px, #8b6948 3px 5px, #d1ad81 6px 9px, #765537 10px 17px, #4a3523 18px 23px, transparent 27px) top center / 100% 28px no-repeat,
-    linear-gradient(0deg, #f3d9b2 0 2px, #8b6948 3px 5px, #d1ad81 6px 10px, #765537 11px 18px, #4a3523 19px 24px, transparent 29px) bottom center / 100% 30px no-repeat,
-    repeating-linear-gradient(90deg, rgba(67, 48, 31, 0.48) 0 3px, rgba(255, 236, 204, 0.42) 4px 5px, rgba(164, 128, 88, 0.92) 6px 11px, rgba(91, 65, 41, 0.76) 12px 16px) center / 78% 100% no-repeat,
-    linear-gradient(90deg, transparent 0 8%, #5d442e 11%, #a17b54 23%, #c7a77e 48%, #a07a53 76%, #59402a 89%, transparent 92% 100%);
+    radial-gradient(circle 2.5px at 19% 49px, #f2d5a5 0 1px, #765637 1.5px 2px, transparent 2.5px),
+    radial-gradient(circle 2.5px at 81% 49px, #f2d5a5 0 1px, #765637 1.5px 2px, transparent 2.5px),
+    radial-gradient(ellipse 12px 10px at 19% 49px, transparent 0 27%, #eed2a2 30% 34%, #765638 38% 43%, #d2ae7b 47% 52%, transparent 56%),
+    radial-gradient(ellipse 12px 10px at 81% 49px, transparent 0 27%, #eed2a2 30% 34%, #765638 38% 43%, #d2ae7b 47% 52%, transparent 56%),
+    linear-gradient(180deg, transparent 0 2px, #e7c999 3px 5px, #745537 6px 8px, #d4b184 9px 13px, #694b30 14px 18px, #b18b5f 19px 21px, #ead0a5 22px 24px, transparent 25px) top center / 100% 26px no-repeat,
+    linear-gradient(180deg, transparent 0 26px, #5a4029 27px 30px, #b18b61 31px 34px, #e3c597 35px 38px, #8b6742 39px 42px, transparent 43px) top center / 100% 44px no-repeat,
+    linear-gradient(180deg, transparent 0 58px, #5b422b 59px 62px, #d7b789 63px 66px, #8a6743 67px 70px, #e7c99a 71px 73px, #5b422b 74px 77px, transparent 78px) top center / 100% 79px no-repeat,
+    linear-gradient(0deg, #f0d4a7 0 2px, #725333 3px 6px, #c6a276 7px 10px, #65492d 11px 16px, #b18a5c 17px 20px, #ebcfa1 21px 23px, #5a412b 24px 29px, transparent 30px) bottom center / 100% 31px no-repeat,
+    linear-gradient(0deg, transparent 0 30px, #4c3724 31px 34px, #c09a6b 35px 38px, #e4c698 39px 42px, #775737 43px 47px, #d0ad7d 48px 51px, #58402a 52px 56px, transparent 57px) bottom center / 100% 58px no-repeat,
+    repeating-linear-gradient(90deg, rgba(74, 54, 34, 0.72) 0 2px, rgba(238, 212, 171, 0.6) 3px 4px, rgba(186, 147, 99, 0.96) 5px 9px, rgba(124, 92, 58, 0.68) 10px 12px) center 76px / 76% calc(100% - 134px) no-repeat,
+    linear-gradient(90deg, transparent 0 8%, #503b28 11%, #916e48 17%, #c3a078 29%, #dfc397 50%, #bf9a6d 71%, #876442 83%, #4f3926 91%, transparent 94%) center 76px / 100% calc(100% - 134px) no-repeat;
   background-repeat: no-repeat;
   content: "";
   opacity: var(--pillar-opacity);
@@ -142,6 +147,14 @@ h3 {
 
 .wordmark span {
   color: var(--accent);
+}
+
+.wordmark-star {
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 0.9em;
+  text-shadow: 0 0 10px rgba(232, 200, 120, 0.62);
+  vertical-align: 0.04em;
 }
 
 .nav-links {
@@ -495,7 +508,26 @@ main::before {
 
 .inner-page {
   position: relative;
+  isolation: isolate;
   padding-block: 83px 112px;
+}
+
+.inner-page::before {
+  position: absolute;
+  z-index: -1;
+  top: 28px;
+  right: 7%;
+  width: min(390px, 42vw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, transparent 0 68%, rgba(232, 200, 120, 0.12) 68.3% 68.6%, transparent 69%),
+    radial-gradient(circle, transparent 0 80%, rgba(232, 200, 120, 0.08) 80.3% 80.6%, transparent 81%),
+    repeating-conic-gradient(from -1.5deg, transparent 0deg 14.5deg, rgba(232, 200, 120, 0.1) 14.7deg 15deg, transparent 15.2deg 29.5deg);
+  mask: radial-gradient(circle, transparent 0 62%, #000 63% 86%, transparent 87%);
+  opacity: 0.55;
+  content: "";
+  pointer-events: none;
 }
 
 .page-sparkle {
@@ -539,12 +571,55 @@ main::before {
 }
 
 .content-section {
+  position: relative;
   margin-top: 75px;
   padding: 24px;
   border: 1px solid var(--gold-frame-soft);
   border-radius: 10px;
-  background: linear-gradient(145deg, rgba(19, 26, 36, 0.34), rgba(14, 19, 26, 0.24));
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(215, 184, 122, 0.055), transparent 58%),
+    linear-gradient(145deg, rgba(19, 26, 36, 0.34), rgba(14, 19, 26, 0.24));
   box-shadow: 0 18px 44px rgba(0, 0, 0, 0.12), 0 0 24px rgba(215, 184, 122, 0.035);
+}
+
+.content-section::before,
+.certificate-card::before,
+.project-card::before,
+.project-note-space::before,
+.project-video-space::before,
+.spell-game::before,
+.game-content::before,
+.score-card::before {
+  position: absolute;
+  z-index: 2;
+  top: 5px;
+  left: 5px;
+  width: 15px;
+  height: 15px;
+  border-top: 1px solid rgba(240, 207, 151, 0.58);
+  border-left: 1px solid rgba(240, 207, 151, 0.58);
+  content: "";
+  pointer-events: none;
+}
+
+.content-section::after,
+.score-card::after,
+.certificate-card::after,
+.project-card::after,
+.project-note-space::after,
+.project-video-space::after,
+.spell-game::after,
+.game-content::after {
+  position: absolute;
+  z-index: 2;
+  right: 5px;
+  bottom: 5px;
+  width: 15px;
+  height: 15px;
+  border-right: 1px solid rgba(240, 207, 151, 0.58);
+  border-bottom: 1px solid rgba(240, 207, 151, 0.58);
+  content: "";
+  pointer-events: none;
 }
 
 .section-heading {
@@ -598,16 +673,6 @@ main::before {
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.13), inset 0 1px rgba(255, 255, 255, 0.025);
 }
 
-.score-card::before {
-  position: absolute;
-  top: 0;
-  left: 25px;
-  width: 30px;
-  height: 1px;
-  background: rgba(215, 184, 122, 0.55);
-  content: "";
-}
-
 .card-label {
   color: var(--muted);
   font-size: 0.78rem;
@@ -638,6 +703,7 @@ main::before {
 
 .certificate-card,
 .project-card {
+  position: relative;
   overflow: hidden;
   border: 1px solid var(--gold-frame);
   border-radius: 7px;
@@ -653,14 +719,6 @@ main::before {
   box-shadow: 0 20px 46px rgba(0, 0, 0, 0.24), 0 0 28px rgba(215, 184, 122, 0.11);
 }
 
-.certificate-image {
-  height: 245px;
-  overflow: hidden;
-  border-bottom: 1px solid var(--gold-frame-soft);
-  background: var(--surface-raised);
-}
-
-.certificate-image img,
 .project-image img {
   width: 100%;
   height: 100%;
@@ -669,15 +727,8 @@ main::before {
   transition: transform 420ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-.certificate-card:hover .certificate-image img,
 .project-card:hover .project-image img {
   transform: scale(1.025);
-}
-
-.certificate-image .image-fallback {
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-content: center;
 }
 
 .certificate-caption {
@@ -686,6 +737,30 @@ main::before {
   justify-content: space-between;
   gap: 15px;
   padding: 17px 19px;
+}
+
+.certificate-text-card {
+  min-height: 238px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(215, 184, 122, 0.075), transparent 62%),
+    linear-gradient(155deg, rgba(19, 26, 36, 0.94), rgba(14, 19, 26, 0.96));
+}
+
+.certificate-text-card .certificate-caption {
+  align-items: flex-start;
+  padding: 24px 24px 10px;
+}
+
+.certificate-description {
+  margin: 0;
+  padding: 8px 24px 25px;
+  color: #e2d5bf;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.08rem;
+  line-height: 1.65;
 }
 
 .certificate-caption h3 {
@@ -811,6 +886,7 @@ main::before {
 
 .project-note-space,
 .project-video-space {
+  position: relative;
   min-height: 0;
   padding: 13px 15px;
   border: 1px solid var(--gold-frame-soft);
@@ -885,6 +961,25 @@ main::before {
   width: min(760px, 100%);
   height: 620px;
   background: radial-gradient(ellipse at 50% 12%, rgba(183, 142, 79, 0.14), transparent 68%);
+  content: "";
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.home-profile::after {
+  position: absolute;
+  z-index: -1;
+  top: 200px;
+  left: 50%;
+  width: min(280px, calc(100vw - 48px));
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, transparent 0 68%, rgba(232, 200, 120, 0.28) 68.3% 68.6%, transparent 69%),
+    radial-gradient(circle, transparent 0 80%, rgba(232, 200, 120, 0.16) 80.3% 80.6%, transparent 81%),
+    repeating-conic-gradient(from -1.5deg, transparent 0deg 14.5deg, rgba(232, 200, 120, 0.22) 14.7deg 15deg, transparent 15.2deg 29.5deg);
+  mask: radial-gradient(circle, transparent 0 62%, #000 63% 86%, transparent 87%);
+  opacity: 0.72;
   content: "";
   pointer-events: none;
   transform: translateX(-50%);
@@ -992,11 +1087,37 @@ main::before {
 }
 
 .interest-section {
+  position: relative;
+  overflow: hidden;
   padding: 21px 22px 22px;
   border: 1px solid rgba(215, 184, 122, 0.62);
   border-radius: 7px;
   background: linear-gradient(145deg, rgba(19, 26, 36, 0.76), rgba(14, 19, 26, 0.88));
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.13), 0 0 0 1px rgba(215, 184, 122, 0.07), inset 0 1px rgba(255, 255, 255, 0.025);
+}
+
+.interest-section::before,
+.interest-section::after {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-color: rgba(240, 207, 151, 0.72);
+  content: "";
+  pointer-events: none;
+}
+
+.interest-section::before {
+  top: 5px;
+  left: 5px;
+  border-top: 1px solid rgba(240, 207, 151, 0.72);
+  border-left: 1px solid rgba(240, 207, 151, 0.72);
+}
+
+.interest-section::after {
+  right: 5px;
+  bottom: 5px;
+  border-right: 1px solid rgba(240, 207, 151, 0.72);
+  border-bottom: 1px solid rgba(240, 207, 151, 0.72);
 }
 
 .interest-section h2 {
@@ -1062,6 +1183,7 @@ main::before {
 }
 
 .spell-game {
+  position: relative;
   width: min(100%, 760px);
   margin-inline: auto;
   padding: 24px 28px 20px;
@@ -1106,6 +1228,7 @@ main::before {
 }
 
 .game-content {
+  position: relative;
   min-height: 248px;
   display: flex;
   flex-direction: column;
@@ -1348,9 +1471,6 @@ main::before {
     min-height: 180px;
   }
 
-  .certificate-image {
-    height: 205px;
-  }
 }
 
 @media (max-width: 560px) {
@@ -1381,6 +1501,11 @@ main::before {
   .home-profile {
     width: calc(100% - 36px);
     padding-block: 43px 66px;
+  }
+
+  .home-profile::after {
+    top: 130px;
+    width: min(270px, calc(100vw - 48px));
   }
 
   .home-eyebrow {
@@ -1523,10 +1648,6 @@ main::before {
 
   .certificate-grid {
     grid-template-columns: 1fr;
-  }
-
-  .certificate-image {
-    height: 230px;
   }
 
   .project-card {
