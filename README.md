@@ -1,28 +1,45 @@
 # Malika's portfolio
 
-A lightweight, multi-page portfolio built with plain HTML and CSS. No build step or external packages are required.
+A small portfolio site for Malika's studies, interests, and early projects. It uses a dark Magical Academy theme with gold accents.
 
 ## Pages
 
-- `index.html` — introduction, profile photo slot, languages, and hobbies
-- `about.html` — exam scores, academic certificates, and gymnastics awards
-- `projects.html` — Logic Gates, Hour of Code, and Robotics, with space for notes and video links
-- `arcade.html` — a short, interactive spellbook quiz
-- `css/style.css` — shared colors, typography, layout, and responsive styles
-- `js/arcade.js` — quiz questions and game interaction
-- `images/` — place your profile, certificate, and project images here
+- `index.html` — introduction, portrait, languages, and hobbies
+- `about.html` — exam results, school certificates, and gymnastics recognition
+- `projects.html` — three projects with spaces for descriptions and optional links
+- `arcade.html` — an interactive spellbook quiz
 
-The theme uses a dark, warm-academy palette and a restrained gold sparkle motif. Headings use Elephant Pro when installed, with editorial serif fallbacks; no font files or external services are required.
+## Project structure
 
-## Personalize it
+```text
+.
+├── index.html
+├── about.html
+├── projects.html
+├── arcade.html
+├── css/
+│   └── style.css
+├── js/
+│   └── arcade.js
+├── images/
+│   └── .gitkeep
+└── README.md
+```
 
-1. Replace the sample paragraphs and project descriptions in the HTML pages with your own details.
-2. Add your portrait as `images/profile.jpg`.
-3. Add certificate images as `academic-certificate-1.jpg`, `academic-certificate-2.jpg`, `gymnastics-certificate.jpg`, and `appreciation-letter.jpg`.
-4. Add project previews as `project-1.jpg`, `hour-of-code.jpg`, and `robotics.jpg`.
-5. Replace the `https://github.com/` links in each page footer with your GitHub profile or repository URL. The link opens your destination; update the visible label if you prefer.
-6. Remove the DİM score card if you do not want to include it.
+## Technologies
 
-Image slots display a quiet placeholder until an image with the matching filename is added. You can rename the files or change the corresponding `src` values in the HTML.
+The pages are written in HTML and styled with the shared stylesheet at `css/style.css`. The Arcade quiz uses plain JavaScript in `js/arcade.js`. There are no packages or build step.
 
-Open `index.html` in a browser to preview the site. Since this is static HTML, it can also be hosted directly with GitHub Pages.
+## Add your own details
+
+- Replace text in the HTML pages with your own details.
+- Add your portrait as `images/profile.jpg`.
+- Add certificate images as `academic-certificate-1.jpg`, `academic-certificate-2.jpg`, `gymnastics-certificate.jpg`, and `appreciation-letter.jpg`.
+- Add project previews as `project-1.jpg`, `hour-of-code.jpg`, and `robotics.jpg`.
+- Fill in the project description and optional YouTube or project link spaces in `projects.html`.
+
+The image slots show a short prompt until the matching file is added. You can change image filenames by editing the corresponding `src` values in the HTML.
+
+Each page footer links to the [project repository](https://github.com/2009-blip/2009-blip.github.io).
+
+Open `index.html` in a browser to preview the site. Since it is a static site, it can also be hosted with GitHub Pages.
